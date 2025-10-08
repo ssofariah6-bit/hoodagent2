@@ -14,10 +14,10 @@ function BasicExample() {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav"className="justify-content-center" >
           <Nav>
-            <Nav.Link href="/" className="mx-3 fw-bold">Our Story</Nav.Link>
-            <Nav.Link href="/Catalogue" className="mx-3 fw-bold">Catalogue</Nav.Link>
-            <Nav.Link href="/Event" className="mx-3 fw-bold">Event</Nav.Link>
-            <Nav.Link href="/Division" className="mx-3 fw-bold">Division</Nav.Link>
+            <Nav.Link href="/" className="mx-3 fw-bold" style={{color:'white'}}>Our Story</Nav.Link>
+            <Nav.Link href="/Catalogue" className="mx-3 fw-bold" style={{color:'white'}}>Catalogue</Nav.Link>
+            <Nav.Link href="/Event" className="mx-3 fw-bold" style={{color:'white'}}>Event</Nav.Link>
+            <Nav.Link href="/Division" className="mx-3 fw-bold" style={{color:'white'}}>Division</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
