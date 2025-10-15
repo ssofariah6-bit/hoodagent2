@@ -13,10 +13,10 @@ const Products = () => (
                 {nama: 'Nagendra Gajasora', gambar: '/home/produk4.png'}
             ].map((item, index) => (
                 <Col key={index} md={3} sm={6}>
-                    <Card className='shadow text-center-border-0' style={{backgroundColor: 'black'}}>
+                    <Card className='shadow text-center-border-0' style={{backgroundColor: 'white'}}>
                         <Card.Img variant='top' src={item.gambar} />
                         <Card.Body>
-                            <Card.Title style={{color:"white"}}>{item.nama}</Card.Title>
+                            <Card.Title style={{color:"black"}}>{item.nama}</Card.Title>
                         </Card.Body>
                     </Card>
                 </Col>

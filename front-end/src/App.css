@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'Coolvetica';
-  src: url('./asset/font/Coolvetica\ Rg.otf') format('opentype');
+  src: url('./asset/font/Coolvetica Rg.otf') format('opentype');
   font-weight: bold;
   font-style: normal;
 }
-body{
+.App {
   font-family: 'Coolvetica', sans-serif;
 }
 h2{

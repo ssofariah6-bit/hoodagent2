@@ -1,0 +1,10 @@
+{
+  "admins": [
+    {
+      "id": "1",
+      "name": "Admin Hood Agent",
+      "email": "admin@hoodagent.com",
+      "password": "admin123"
+    }
+  ]
+}
