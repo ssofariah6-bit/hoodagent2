@@ -55,7 +55,7 @@ const AdminLoginPage = () => {
         <div className="text-center mb-4">
           <h1
             className="fw-bold text-white mb-2"
-            style={{ fontSize: "2.5rem" }}
+            style={{ fontSize: "2.5rem", paddingTop: "15px"}}
           >
             Admin Panel
           </h1>

@@ -1,5 +1,5 @@
 import { Container, Row, Col } from 'react-bootstrap';
-import { FaWhatsapp, FaInstagram, FaTiktok, FaStore } from "react-icons/fa";
+import { FaWhatsapp, FaInstagram, FaTiktok, FaYoutube } from "react-icons/fa";
 import { SiShopee } from "react-icons/si";
 
 
@@ -14,11 +14,11 @@ function Contact() {
             <Col md={3} className='mb-3'>
                 <h5 className='fw-bold'>Visit Us</h5>
                 <div style={{ display: 'flex', gap: '10px', fontSize: '20px' }}>
-                    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer"><FaWhatsapp color="white" /></a>
-                    <a href="https://instagram.com/namaperusahaan" target="_blank" rel="noopener noreferrer"><FaInstagram color="white" /></a>
-                    <a href="https://tiktok.com/@namaperusahaan" target="_blank" rel="noopener noreferrer"><FaTiktok color="white" /></a>
-                    <a href="https://shopee.com/namaperusahaan" target="_blank" rel="noopener noreferrer"><SiShopee color="white" /></a>
-                    <a href="https://tokopedia.com/namaperusahaan" target="_blank" rel="noopener noreferrer"><FaStore color="white" /></a>
+                    <a href="http://wa.me/message/IONCXXUB3M4DF1" target="_blank" rel="noopener noreferrer"><FaWhatsapp color="white" /></a>
+                    <a href="https://www.instagram.com/hoodagent_bhapri/" target="_blank" rel="noopener noreferrer"><FaInstagram color="white" /></a>
+                    <a href="https://www.tiktok.com/@hoodagent_" target="_blank" rel="noopener noreferrer"><FaTiktok color="white" /></a>
+                    <a href="https://www.youtube.com/@hoodagent/featured" target="_blank" rel="noopener noreferrer"><FaYoutube color="white" /></a>
+                    <a href="https://shopee.co.id/hoodagent_?page=0&shopCollection=243696439" target="_blank" rel="noopener noreferrer"><SiShopee color="white" /></a>
                 </div>
             </Col>
 

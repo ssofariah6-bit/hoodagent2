@@ -7,12 +7,11 @@ export default function Home() {
     return (
         <div className='home'> 
       <Slider/> <hr/>
-      {/* <img src="/home/logo1.png" alt="logo" style={{width:"100%", height:"400px"}}></img> <hr/> */}
       <h2 style={{textAlign:'center'}}>Our Best Products</h2>
       <Products/>
       <SliderProduk/><hr/>
       <h2 style={{textAlign:'center', backgroundColor:'black', color:'white'}} className='mb-0 pt-4 fw-bold'>Those Who Already Trust Us</h2>
-      <img src='/home/Map Location.gif' alt='peta' class='img-fluid' style={{width:'100%', height: '400px', backgroundColor: 'black'}}></img>
+      <img src='/home/MapNew.gif' alt='peta' class='img-fluid' style={{width:'100%', height: '400px', backgroundColor: 'black'}}></img>
     </div>
     )
 }

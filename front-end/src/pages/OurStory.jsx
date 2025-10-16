@@ -66,25 +66,29 @@ export default function OurStory() {
             <h2 style={{textAlign:'center', fontWeight:'bold', marginBottom:'25px'}}>Philosophy Logo</h2>
             <Row className="justify-content-center">
                 <Col md={3}>
-                    <Image src='/home/logo1.png' alt='filosofi' fluid style={{width:200, height:200}} />
+                    <Image src='/filosofi/Romawi.png' alt='filosofi' fluid style={{width:200, height:200}} />
                 </Col>
 
                 <Col md={3}>
-                    <Image src='/home/logo1.png' alt='filosofi' fluid style={{width:200, height:200}} />
+                    <Image src='/filosofi/Kubah.png' alt='filosofi' fluid style={{width:200, height:200}} />
                 </Col>
 
                 <Col md={3}>
-                    <Image src='/home/logo1.png' alt='filosofi' fluid style={{width:200, height:200}} />
+                    <Image src='/filosofi/Bintara.png' alt='filosofi' fluid style={{width:200, height:200}} />
+                </Col>
+
+                <Col md={3}>
+                    <Image src='/filosofi/HA.png' alt='filosofi' fluid style={{width:200, height:200}} />
                 </Col>
             </Row>
             <p style={{marginTop:'25px', textAlign:'justify'}}>Logo Hood Agent merupakan perpaduan huruf H dan A dengan simbol Bintara Tinggi, serta sentuhan gaya Romawi/Klasik. Bentuk kubah masjid yang bermakna selalu bertakwa kepada Tuhan yang Maha Esa. Logo ini mencerminkan kekuatan, persatuan dan integritas yang menjadi identitas Hood Agent sejah tahun 2015.</p>
         </Container>
 
-        <h2 style={{textAlign:'center', fontWeight:'bold'}}>Our Member Team</h2>
-        <img src='/home/teamHA.jpeg' alt='member team' fluid style={{width:'100%', height:'460px'}} />
+        {/* <h2 style={{textAlign:'center', fontWeight:'bold'}}>Our Member Team</h2>
+        <img src='/home/teamHA.jpeg' alt='member team' fluid style={{width:'100%', height:'460px'}} /> */}
 
-        <Container style={{height:'400px'}}>
-            <h2 style={{textAlign:'center', fontWeight:'bold', margin:'20px'}}>Our CEO's Profile</h2>
+        <Container style={{height:'450px'}}>
+            <h2 style={{textAlign:'center', fontWeight:'bold', margin:'20px', paddingTop:'25px'}}>Our CEO's Profile</h2>
             <Row className="align-items-center">
                 <Col md={4} style={{marginBottom:'20px'}}>
                     <Image src='/home/logo1.png' alt='CEO' style={{weight:'250px', height:'250px'}} />

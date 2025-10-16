@@ -17,15 +17,18 @@ function BasicExample() {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="mx-auto">
+            <NavLink exact to="/" activeClassname="active" className="nav-link mx-3 fw-bold text-white">Home</NavLink>
             <NavLink exact to="/OurStory" activeClassname="active" className="nav-link mx-3 fw-bold text-white">Our Story</NavLink>
             <NavLink exact to="/Catalog" activeClassname="active" className="nav-link mx-3 fw-bold text-white">Catalog</NavLink>
             <NavLink exact to="/Event" activeClassname="active" className="nav-link mx-3 fw-bold text-white">Event</NavLink>
-            <NavLink exact to="/Division" activeClassname="active" className="nav-link mx-3 fw-bold text-white">Division</NavLink>
           </Nav>
 
         <div className="d-flex align-items-center">
           <Button as={NavLink} to="/admin/login" variant="light" className="ms-3 fw-bold" style={{color:'#cb3b0f'}}>
             Login
+          </Button>
+          <Button as={NavLink} to="/admin/register" variant="light" className="ms-3 fw-bold" style={{color:'#cb3b0f'}}>
+            Register
           </Button>
         </div>
         </Navbar.Collapse>
