@@ -16,7 +16,7 @@ const AdminRegisterPage = () => {
 
   useEffect(() => {
     if (admin) {
-      navigate("/admin/dashboard");
+      navigate.push("/admin/dashboard");
     }
   }, [admin, navigate]);
 
@@ -50,7 +50,7 @@ const AdminRegisterPage = () => {
     setIsLoading(false);
 
     if (result.success) {
-      navigate("/admin/dashboard");
+      navigate.push("/admin/dashboard");
     } else {
       setError(result.message);
     }

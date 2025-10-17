@@ -3,7 +3,7 @@ import axios from "axios";
 
 const AdminAuthContext = createContext();
 
-const API_URL ="http//localhost:3004";
+const API_URL ="http://localhost:3004";
 
 export const useAdminAuth =() => {
     const context = useContext(AdminAuthContext);

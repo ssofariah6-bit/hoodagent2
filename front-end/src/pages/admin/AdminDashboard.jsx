@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { useHistory, useLocation, NavLink, Route, Switch } from "react-router-dom";
 import { useAdminAuth } from "../../context/AdminAuthContext";
 import { Container, Row, Col, Button, Nav } from "react-bootstrap";
+import ProductsManagement from "./ProductsManagement";
+import EventsManagement from "./EventsManagement";
 
 const AdminDashboard = () => {
   const { admin, logout } = useAdminAuth();
@@ -16,9 +18,7 @@ const AdminDashboard = () => {
 
   const menuItems = [
     { path: "/admin/dashboard/products", icon: "🛍️", label: "Products" },
-    { path: "/admin/dashboard/projects", icon: "📁", label: "Catalog (Projects)" },
     { path: "/admin/dashboard/events", icon: "📅", label: "Events" },
-    { path: "/admin/dashboard/divisi", icon: "👥", label: "Divisi" },
   ];
 
   const isActive = (path) => location.pathname === path;
@@ -155,18 +155,9 @@ const AdminDashboard = () => {
           <Container fluid className="p-4">
             <Switch>
               {/* Ganti komponen di sini sesuai kebutuhan */}
-              <Route path="/admin/dashboard/products">
-                <h5>Products Page</h5>
-              </Route>
-              <Route path="/admin/dashboard/projects">
-                <h5>Catalog (Projects) Page</h5>
-              </Route>
-              <Route path="/admin/dashboard/events">
-                <h5>Events Page</h5>
-              </Route>
-              <Route path="/admin/dashboard/divisi">
-                <h5>Divisi Page</h5>
-              </Route>
+              <Route path="/admin/dashboard/products" component={ProductsManagement} />
+                
+              <Route path="/admin/dashboard/events" component={EventsManagement} />
             </Switch>
           </Container>
         </Col>

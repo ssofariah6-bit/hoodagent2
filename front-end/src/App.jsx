@@ -1,8 +1,3 @@
-// import Products from './component/Products';
-// import Contact from './component/Contact';
-// import Slider from './component/Slider';
-// import SliderProduk from './component/SliderProduk';
-//import React from 'react';
 import { BrowserRouter, Route, Switch } from "react-router-dom";
 import {NavbarComp, Contact} from './component';
 import {Home, OurStory, Catalog, Event} from './pages/Index';
@@ -10,6 +5,8 @@ import ProtectedRoute from "./component/ProtectedRoute";
 import AdminLoginPage from "./pages/adminLoginPage";
 import AdminRegisterPage from "./pages/AdminRegisterPage";
 import AdminDashboard from "./pages/admin/AdminDashboard";
+import EventsManagement from "./pages/admin/EventsManagement";
+import ProductsManagement from "./pages/admin/ProductsManagement";
 import { AdminAuthProvider } from "./context/AdminAuthContext";
 
 
@@ -30,12 +27,15 @@ function App() {
 
             <Route
             path="/admin/dashboard"
-            element={
+            render={() => (
               <ProtectedRoute>
                 <AdminDashboard />
               </ProtectedRoute>
-            }
+          )}
           ></Route>
+
+          <Route path="/admin/dashboard/products" component={ProductsManagement} />
+          <Route path="/admin/dashboard/events" component={EventsManagement} />
 
           </Switch>
         </main>
@@ -46,22 +46,3 @@ function App() {
 }
 
 export default App;
-// function App() {
-//   return (
-//     <BrowserRouter>
-//       <NavbarComp />
-//     <main>
-//       <Switch>
-//         <Route exact path='/' component={Home} />
-//         <Route exact path='/Login' component={Login} />
-//         <Route exact path='/OurStory' component={OurStory} />
-//         <Route exact path='/Event' component={Event} />
-//         <Route exact path='/Division' component={Division} />
-//       </Switch>
-//     </main>
-//     <Contact />
-//     </BrowserRouter>
-//    );
-// }
-
-// export default App;
